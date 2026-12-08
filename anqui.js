@@ -71,7 +71,10 @@ function applyTheme(theme) {
   themeMenu
     .querySelectorAll(".theme-option")
     .forEach((option) =>
-      option.setAttribute("aria-checked", String(option.dataset.theme === theme)),
+      option.setAttribute(
+        "aria-checked",
+        String(option.dataset.theme === theme),
+      ),
     );
 }
 
@@ -384,8 +387,6 @@ function renderCards() {
     const backFooter = document.createElement("div");
     backFooter.className = "card-footer";
 
-    backFooter.appendChild(deleteBtn);
-
     const backVoltearBtn = document.createElement("button");
     backVoltearBtn.type = "button";
     backVoltearBtn.className = "btn-chip";
@@ -394,7 +395,7 @@ function renderCards() {
       e.stopPropagation();
       flashcard.classList.toggle("flipped");
     });
-    backFooter.appendChild(backVoltearBtn);
+    backFooter.append(backVoltearBtn, deleteBtn);
     backFace.append(backTop, backText, backFooter);
 
     flashcard.append(frontFace, backFace);
