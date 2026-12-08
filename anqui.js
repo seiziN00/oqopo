@@ -324,7 +324,7 @@ function renderCards() {
     const empty = document.createElement("div");
     empty.className = "empty-state";
     empty.textContent =
-      "Aún no tienes tarjetas. Pulsa «+ Nueva card» para empezar.";
+      "No hay nada aquí. Carga las 100 preguntas desde el botón de arriba.";
     container.appendChild(empty);
     return;
   }
