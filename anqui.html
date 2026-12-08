@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Flashcards</title>
+    <link rel="stylesheet" href="anqui.css" />
+  </head>
+  <body>
+    <div class="app">
+      <header>
+        <div class="brand">
+          <h1>Flashcards</h1>
+          <p id="card-count">0 tarjetas</p>
+        </div>
+        <div class="toolbar">
+          <button
+            type="button"
+            class="btn-ghost"
+            id="theme-toggle-btn"
+            aria-pressed="false"
+          >
+            Oscuro
+          </button>
+          <button type="button" class="btn-ghost" id="shuffle-btn">
+            Mezclar
+          </button>
+          <button type="button" class="btn-primary" id="toggle-form-btn">
+            + Nueva card
+          </button>
+        </div>
+      </header>
+
+      <div class="modal-overlay" id="new-card-modal">
+        <div
+          class="modal"
+          role="dialog"
+          aria-modal="true"
+          aria-labelledby="new-card-title"
+        >
+          <p class="modal-eyebrow">Nueva tarjeta</p>
+          <h2 id="new-card-title">Crear flashcard</h2>
+          <form id="flashcard-form">
+            <div class="form-group">
+              <label for="front-input">Anverso</label>
+              <input
+                type="text"
+                id="front-input"
+                placeholder="Pregunta o concepto"
+                required
+                autocomplete="off"
+              />
+            </div>
+            <div class="form-group">
+              <label for="back-input">Reverso</label>
+              <input
+                type="text"
+                id="back-input"
+                placeholder="Respuesta o definición"
+                required
+                autocomplete="off"
+              />
+            </div>
+            <div class="form-actions">
+              <button type="button" class="btn-ghost" id="cancel-form-btn">
+                Cancelar
+              </button>
+              <button type="submit" class="btn-primary">Guardar</button>
+            </div>
+          </form>
+        </div>
+      </div>
+
+      <main class="flashcards-grid" id="flashcards-container"></main>
+    </div>
+
+    <div class="modal-overlay" id="match-modal">
+      <div
+        class="modal"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="modal-question"
+      >
+        <p class="modal-eyebrow">Modo Match</p>
+        <h2 id="modal-question">Pregunta</h2>
+
+        <textarea
+          id="match-input"
+          placeholder="Escribe tu respuesta..."
+          autocomplete="off"
+          rows="1"
+        ></textarea>
+
+        <div class="score-row">
+          <span class="score-label">Precisión</span>
+          <span class="score-display" id="score-result">0%</span>
+        </div>
+
+        <div class="hint-box">
+          <button type="button" class="btn-ghost" id="mostrar-iniciales">
+            Iniciales
+          </button>
+          <span id="iniciales-container"></span>
+        </div>
+
+        <div class="modal-footer">
+          <button type="button" class="btn-ghost" id="btn-close-modal">
+            Cerrar
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <script src="anqui.js"></script>
+  </body>
+</html>
