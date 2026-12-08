@@ -1,6 +1,19 @@
 const THEME_KEY = "flashcards_theme";
+const MODE_KEY = "flashcards_mode";
 const rootEl = document.documentElement;
-const themeToggleBtn = document.getElementById("theme-toggle-btn");
+const themeMenuBtn = document.getElementById("theme-menu-btn");
+const themeMenu = document.getElementById("theme-menu");
+const modeToggleBtn = document.getElementById("mode-toggle-btn");
+const iconSun = modeToggleBtn.querySelector(".icon-sun");
+const iconMoon = modeToggleBtn.querySelector(".icon-moon");
+
+const THEMES = [
+  { id: "calm", label: "Calm", swatch: "#2f5d50" },
+  { id: "fire", label: "Fire", swatch: "#d9622b" },
+  { id: "tron", label: "Tron", swatch: "#29d3ff" },
+  { id: "obsidian", label: "Obsidian", swatch: "#a877f5" },
+  { id: "kawaii", label: "Kawaii", swatch: "#e05a94" },
+];
 
 const newCardModal = document.getElementById("new-card-modal");
 const toggleFormBtn = document.getElementById("toggle-form-btn");
@@ -26,24 +39,103 @@ let isAnimatingInitials = false;
 
 function getInitialTheme() {
   const saved = localStorage.getItem(THEME_KEY);
-  if (saved === "dark" || saved === "light") return saved;
+  if (THEMES.some((t) => t.id === saved)) return saved;
+  return "calm";
+}
+
+function getInitialMode() {
+  const saved = localStorage.getItem(MODE_KEY);
+  if (saved === "light" || saved === "dark") return saved;
   return window.matchMedia("(prefers-color-scheme: dark)").matches
     ? "dark"
     : "light";
 }
 
-function applyTheme(theme) {
-  const isDark = theme === "dark";
-  rootEl.setAttribute("data-theme", theme);
-  localStorage.setItem(THEME_KEY, theme);
-  themeToggleBtn.textContent = isDark ? "Claro" : "Oscuro";
-  themeToggleBtn.setAttribute("aria-pressed", String(isDark));
+function currentMode() {
+  return rootEl.getAttribute("data-mode") === "dark" ? "dark" : "light";
 }
 
-themeToggleBtn.addEventListener("click", () => {
-  const current =
-    rootEl.getAttribute("data-theme") === "dark" ? "dark" : "light";
-  applyTheme(current === "dark" ? "light" : "dark");
+function updateModeUI(mode) {
+  const isDark = mode === "dark";
+  iconSun.toggleAttribute("hidden", !isDark);
+  iconMoon.toggleAttribute("hidden", isDark);
+  const nextModeLabel = isDark ? "claro" : "oscuro";
+  modeToggleBtn.setAttribute("aria-pressed", String(isDark));
+  modeToggleBtn.setAttribute("aria-label", `Cambiar a modo ${nextModeLabel}`);
+  modeToggleBtn.title = `Cambiar a modo ${nextModeLabel}`;
+}
+
+function applyTheme(theme) {
+  rootEl.setAttribute("data-theme", theme);
+  localStorage.setItem(THEME_KEY, theme);
+  themeMenu
+    .querySelectorAll(".theme-option")
+    .forEach((option) =>
+      option.setAttribute("aria-checked", String(option.dataset.theme === theme)),
+    );
+}
+
+function applyMode(mode) {
+  rootEl.setAttribute("data-mode", mode);
+  localStorage.setItem(MODE_KEY, mode);
+  updateModeUI(mode);
+}
+
+function toggleMode() {
+  applyMode(currentMode() === "dark" ? "light" : "dark");
+}
+
+function buildThemeMenu() {
+  THEMES.forEach((theme) => {
+    const option = document.createElement("button");
+    option.type = "button";
+    option.className = "theme-option";
+    option.dataset.theme = theme.id;
+    option.setAttribute("role", "menuitemradio");
+    option.setAttribute("aria-checked", "false");
+
+    const swatch = document.createElement("span");
+    swatch.className = "theme-swatch";
+    swatch.style.backgroundColor = theme.swatch;
+
+    const label = document.createElement("span");
+    label.textContent = theme.label;
+
+    option.append(swatch, label);
+    option.addEventListener("click", () => {
+      applyTheme(theme.id);
+      closeThemeMenu();
+    });
+    themeMenu.appendChild(option);
+  });
+}
+
+function openThemeMenu() {
+  themeMenu.hidden = false;
+  themeMenuBtn.setAttribute("aria-expanded", "true");
+}
+
+function closeThemeMenu() {
+  themeMenu.hidden = true;
+  themeMenuBtn.setAttribute("aria-expanded", "false");
+}
+
+themeMenuBtn.addEventListener("click", (e) => {
+  e.stopPropagation();
+  if (themeMenu.hidden) openThemeMenu();
+  else closeThemeMenu();
+});
+
+themeMenu.addEventListener("click", (e) => e.stopPropagation());
+
+modeToggleBtn.addEventListener("click", toggleMode);
+
+document.addEventListener("click", () => {
+  if (!themeMenu.hidden) closeThemeMenu();
+});
+
+document.addEventListener("keydown", (e) => {
+  if (e.key === "Escape" && !themeMenu.hidden) closeThemeMenu();
 });
 
 function saveToLocalStorage() {
@@ -196,6 +288,25 @@ function shuffle(array) {
   return arr;
 }
 
+function getTextSizeClass(texto) {
+  const len = texto.trim().length;
+  if (len > 220) return "is-tiny";
+  if (len > 140) return "is-small";
+  if (len > 80) return "is-compact";
+  return "";
+}
+
+function createCardContent(texto) {
+  const el = document.createElement("div");
+  el.className = "card-content";
+  const sizeClass = getTextSizeClass(texto);
+  if (sizeClass) el.classList.add(sizeClass);
+  const span = document.createElement("span");
+  span.textContent = texto;
+  el.appendChild(span);
+  return el;
+}
+
 function renderCards() {
   container.innerHTML = "";
   updateCounter();
@@ -223,9 +334,7 @@ function renderCards() {
     frontTop.className = "card-top";
     frontTop.textContent = "Anverso";
 
-    const frontText = document.createElement("div");
-    frontText.className = "card-content";
-    frontText.textContent = card.front;
+    const frontText = createCardContent(card.front);
 
     const frontFooter = document.createElement("div");
     frontFooter.className = "card-footer";
@@ -270,9 +379,7 @@ function renderCards() {
     backTop.className = "card-top";
     backTop.textContent = "Reverso";
 
-    const backText = document.createElement("div");
-    backText.className = "card-content";
-    backText.textContent = card.back;
+    const backText = createCardContent(card.back);
 
     const backFooter = document.createElement("div");
     backFooter.className = "card-footer";
@@ -401,5 +508,7 @@ function deleteCard(index) {
   renderCards();
 }
 
+buildThemeMenu();
 applyTheme(getInitialTheme());
+applyMode(getInitialMode());
 renderCards();
