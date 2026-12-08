@@ -697,3 +697,44 @@ textarea#match-input {
   justify-content: flex-end;
   margin-top: 1.25rem;
 }
+
+.modal-text {
+  font-size: 0.9rem;
+  color: var(--muted);
+  line-height: 1.6;
+  margin-bottom: 0.5rem;
+}
+
+.modal-text code {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 0.85em;
+  color: var(--accent);
+  background: var(--accent-soft);
+  padding: 0.1rem 0.35rem;
+  border-radius: 4px;
+}
+
+.status-toast {
+  position: fixed;
+  left: 50%;
+  bottom: 1.5rem;
+  transform: translateX(-50%);
+  background: var(--surface);
+  color: var(--text);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 0.7rem 1rem;
+  font-size: 0.85rem;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.16);
+  z-index: 200;
+  max-width: calc(100vw - 2rem);
+}
+
+.status-toast[hidden] {
+  display: none;
+}
+
+.status-toast.is-error {
+  color: var(--danger);
+  border-color: var(--danger);
+}

@@ -87,6 +87,24 @@
           <button
             type="button"
             class="btn-icon"
+            id="load-json-btn"
+            aria-label="Cargar desde data.json"
+            title="Cargar desde data.json"
+          >
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path
+                d="M12 3v11m0 0 3.5-3.5M12 14 8.5 10.5M4 16v3a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-3"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.7"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+            </svg>
+          </button>
+          <button
+            type="button"
+            class="btn-icon"
             id="shuffle-btn"
             aria-label="Mezclar"
             title="Mezclar"
@@ -201,6 +219,32 @@
         </div>
       </div>
     </div>
+
+    <div class="modal-overlay" id="load-json-modal">
+      <div
+        class="modal"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="load-json-title"
+      >
+        <p class="modal-eyebrow">Importar</p>
+        <h2 id="load-json-title">Cargar data.json</h2>
+        <p class="modal-text">
+          ¿Quieres cargar las preguntas y respuestas desde
+          <code>data.json</code>? Esto reemplazará las tarjetas actuales.
+        </p>
+        <div class="modal-footer">
+          <button type="button" class="btn-ghost" id="load-json-cancel">
+            Cancelar
+          </button>
+          <button type="button" class="btn-primary" id="load-json-confirm">
+            Cargar
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <div class="status-toast" id="status-toast" role="status" hidden></div>
 
     <script src="anqui.js"></script>
   </body>

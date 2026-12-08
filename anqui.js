@@ -25,6 +25,12 @@ const container = document.getElementById("flashcards-container");
 const cardCount = document.getElementById("card-count");
 const shuffleBtn = document.getElementById("shuffle-btn");
 
+const loadJsonBtn = document.getElementById("load-json-btn");
+const loadJsonModal = document.getElementById("load-json-modal");
+const loadJsonConfirm = document.getElementById("load-json-confirm");
+const loadJsonCancel = document.getElementById("load-json-cancel");
+const statusToast = document.getElementById("status-toast");
+
 const modal = document.getElementById("match-modal");
 const modalQuestion = document.getElementById("modal-question");
 const matchInput = document.getElementById("match-input");
@@ -468,6 +474,9 @@ document.addEventListener("keydown", (e) => {
   if (e.key === "Escape" && newCardModal.classList.contains("active")) {
     toggleForm(false);
   }
+  if (e.key === "Escape" && loadJsonModal.classList.contains("active")) {
+    closeLoadJsonModal();
+  }
 });
 
 newCardModal.addEventListener("click", (e) => {
@@ -508,6 +517,79 @@ function deleteCard(index) {
   saveToLocalStorage();
   renderCards();
 }
+
+let toastTimer = null;
+function showToast(message, isError = false) {
+  statusToast.textContent = message;
+  statusToast.classList.toggle("is-error", isError);
+  statusToast.hidden = false;
+  if (toastTimer) clearTimeout(toastTimer);
+  toastTimer = setTimeout(() => {
+    statusToast.hidden = true;
+  }, 3500);
+}
+
+function normalizarTarjeta(item) {
+  if (!item || typeof item !== "object") return null;
+  const front = item.front ?? item.question ?? item.pregunta;
+  const back = item.back ?? item.answer ?? item.respuesta;
+  if (typeof front !== "string" || typeof back !== "string") return null;
+  const f = front.trim();
+  const b = back.trim();
+  if (!f || !b) return null;
+  return { front: f, back: b };
+}
+
+function normalizarDatos(data) {
+  const lista = Array.isArray(data)
+    ? data
+    : Array.isArray(data?.cards)
+      ? data.cards
+      : Array.isArray(data?.flashcards)
+        ? data.flashcards
+        : Array.isArray(data?.questions)
+          ? data.questions
+          : null;
+  if (!lista) return [];
+  return lista.map(normalizarTarjeta).filter(Boolean);
+}
+
+function openLoadJsonModal() {
+  loadJsonModal.classList.add("active");
+}
+
+function closeLoadJsonModal() {
+  loadJsonModal.classList.remove("active");
+}
+
+async function cargarDesdeJson() {
+  try {
+    const res = await fetch("data.json", { cache: "no-store" });
+    if (!res.ok) throw new Error(`HTTP ${res.status}`);
+    const raw = await res.json();
+    const tarjetas = normalizarDatos(raw);
+    if (tarjetas.length === 0) {
+      showToast("data.json no contiene tarjetas válidas.", true);
+      return;
+    }
+    flashcards = tarjetas;
+    saveToLocalStorage();
+    renderCards();
+    showToast(`Se cargaron ${tarjetas.length} tarjetas desde data.json.`);
+  } catch (err) {
+    showToast(`No se pudo cargar data.json: ${err.message}`, true);
+  }
+}
+
+loadJsonBtn.addEventListener("click", openLoadJsonModal);
+loadJsonCancel.addEventListener("click", closeLoadJsonModal);
+loadJsonConfirm.addEventListener("click", () => {
+  closeLoadJsonModal();
+  cargarDesdeJson();
+});
+loadJsonModal.addEventListener("click", (e) => {
+  if (e.target === loadJsonModal) closeLoadJsonModal();
+});
 
 buildThemeMenu();
 applyTheme(getInitialTheme());

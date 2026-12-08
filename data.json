@@ -1,0 +1,402 @@
+[
+  {
+    "front": "¿Qué análisis técnico distingue a las SPA de las aplicaciones web tradicionales respecto a la navegación?",
+    "back": "Actualiza el contenido sin recargar la página web."
+  },
+  {
+    "front": "¿Qué análisis permite distinguir el uso de Props frente al State en un componente de React?",
+    "back": "Props son externas y State es interno del componente."
+  },
+  {
+    "front": "¿Cómo aplicaría el comando git status para verificar la preparación de una entrega de código?",
+    "back": "Muestra los archivos modificados y el área de staging."
+  },
+  {
+    "front": "¿Qué análisis justifica el rendimiento de Node.js al gestionar múltiples peticiones simultáneas en un servidor?",
+    "back": "Es asíncrono y gestiona un bucle de eventos único."
+  },
+  {
+    "front": "¿Cómo aplicaría la librería Helmet en Express para mejorar la seguridad de una aplicación web?",
+    "back": "Configura cabeceras HTTP para prevenir vulnerabilidades."
+  },
+  {
+    "front": "¿Qué efecto técnico produce el paso de un arreglo vacío [] en el segundo argumento del Hook useEffect?",
+    "back": "El efecto se ejecuta una única vez al montar el componente."
+  },
+  {
+    "front": "¿Cómo aplicaría el comando git rebase para mantener un historial de commits limpio en un proyecto colaborativo?",
+    "back": "Reorganiza los commits para lograr una línea única."
+  },
+  {
+    "front": "¿Qué instrucción de Dockerfile aplicaría para establecer el comando inicial al encender un contenedor?",
+    "back": "Definir el punto de entrada con la instrucción CMD."
+  },
+  {
+    "front": "¿Qué decisión técnica aplicaría para capturar el valor de un input en un formulario controlado de React?",
+    "back": "Vincular el atributo value a una variable de useState()."
+  },
+  {
+    "front": "¿Cómo aplicaría una migración en Sequelize para añadir una columna nueva a una tabla existente en producción?",
+    "back": "Ejecutar up en el archivo de migración generado."
+  },
+  {
+    "front": "¿Cómo evaluaría el uso de Docker Compose en una aplicación que requiere un servidor y una base de datos?",
+    "back": "Permite orquestar múltiples servicios en un archivo."
+  },
+  {
+    "front": "¿Qué análisis justifica la integración de JWT para la gestión de la autenticación en aplicaciones?",
+    "back": "Permite transmitir información segura mediante un token."
+  },
+  {
+    "front": "¿Qué análisis técnico justifica el uso de la rama develop en lugar de integrar directamente sobre la rama main?",
+    "back": "Permite integrar funciones sin afectar la estabilidad."
+  },
+  {
+    "front": "¿Cómo evaluaría el uso del DOM virtual en React frente a la manipulación directa del DOM del navegador?",
+    "back": "Optimiza el rendimiento actualizando solo lo mínimo."
+  },
+  {
+    "front": "¿Qué acción técnica es necesaria para habilitar la autenticación de una máquina local en GitHub sin usar contraseñas?",
+    "back": "Registrar una llave SSH pública en el perfil web."
+  },
+  {
+    "front": "¿Qué estado lógico garantiza una resistencia pull-down en un pin de entrada en reposo?",
+    "back": "Nivel bajo."
+  },
+  {
+    "front": "¿Qué componente digital permite almacenar un bit de información para registros y contadores?",
+    "back": "Flip-Flop."
+  },
+  {
+    "front": "¿Cuál es una de las vulnerabilidades más críticas en dispositivos IoT recién instalados?",
+    "back": "Claves fábrica."
+  },
+  {
+    "front": "¿Qué plataforma de Google se utiliza para sincronizar datos en tiempo real mediante NoSQL?",
+    "back": "Firebase."
+  },
+  {
+    "front": "¿Qué concepto define la integración de sensores y analítica en procesos de manufactura?",
+    "back": "Industria 4.0."
+  },
+  {
+    "front": "¿Qué dispositivo transforma una magnitud física en una señal eléctrica para su procesamiento?",
+    "back": "Sensor."
+  },
+  {
+    "front": "¿Qué tipo de transmisión caracteriza a la comunicación UART entre dos microcontroladores?",
+    "back": "Asíncrona."
+  },
+  {
+    "front": "¿Cuál es el sistema operativo oficial basado en Debian diseñado para la Raspberry Pi?",
+    "back": "Raspberry Pi OS."
+  },
+  {
+    "front": "¿Qué configuración del multímetro es crítica para medir la corriente sin dañar el fusible?",
+    "back": "En serie."
+  },
+  {
+    "front": "¿Qué puerta lógica genera un estado alto solo si todas sus entradas son estrictamente bajas?",
+    "back": "NOR"
+  },
+  {
+    "front": "¿Qué comando de Arduino activa una resistencia interna para estabilizar un pin de entrada?",
+    "back": "INPUT_PULLUP"
+  },
+  {
+    "front": "¿Qué componente es necesario para que una app de Blynk se conecte con el hardware físico?",
+    "back": "Token."
+  },
+  {
+    "front": "¿Qué tecnología inalámbrica de corto alcance y bajo consumo es común en domótica de mallas?",
+    "back": "Zigbee."
+  },
+  {
+    "front": "¿Qué vertical de ciudad inteligente permite optimizar el flujo vehicular mediante nodos sensores?",
+    "back": "Gestión de tráfico."
+  },
+  {
+    "front": "¿Qué señal de selección permite al maestro comunicarse con un esclavo específico en SPI?",
+    "back": "Slave Select."
+  },
+  {
+    "front": "¿Qué componente de la arquitectura de Android actúa como una interfaz genérica que permite la independencia del hardware?",
+    "back": "Hardware Abstraction Layer."
+  },
+  {
+    "front": "¿Cuál es el propósito fundamental del uso de colores y tipografías según las guías de Material Design?",
+    "back": "Identidad y jerarquía."
+  },
+  {
+    "front": "¿Qué imperativo técnico de persistencia obliga a Gradle a restringir los outputs de sus tareas exclusivamente a elementos del sistema de archivos?",
+    "back": "Escritura física en disco."
+  },
+  {
+    "front": "¿Qué nivel de elevación en DP recomienda Material Design para elementos modales o superpuestos como los diálogos?",
+    "back": "6-24dp."
+  },
+  {
+    "front": "¿Qué ventaja técnica justifica el uso de ConstraintLayout para el diseño de interfaces de usuario altamente complejas?",
+    "back": "Optimiza el árbol."
+  },
+  {
+    "front": "¿Cuál es la representación estandarizada de un artefacto dentro de un sistema de administración de dependencias de Maven?",
+    "back": "group:artifact:version."
+  },
+  {
+    "front": "¿Qué mecanismo de seguridad impide que una aplicación acceda directamente a los datos privados de otra aplicación?",
+    "back": "Aislamiento sandbox."
+  },
+  {
+    "front": "¿Qué anotación de Retrofit se aplica para enviar un objeto completo dentro del cuerpo de una solicitud HTTP POST?",
+    "back": "@Body."
+  },
+  {
+    "front": "¿Cuál es el costo del pago único requerido para registrar una cuenta de desarrollador en Google Play Console?",
+    "back": "25 USD."
+  },
+  {
+    "front": "¿Qué método de la clase Intent se debe aplicar para transferir datos complejos convertidos a colecciones hacia otra actividad?",
+    "back": "putExtra()"
+  },
+  {
+    "front": "¿En qué versión de Android se anunció oficialmente el reemplazo de Dalvik VM por la nueva máquina virtual ART?",
+    "back": "Android L."
+  },
+  {
+    "front": "¿Qué librería moderna de Square se recomienda para la serialización eficiente de JSON orientada a proyectos en Kotlin?",
+    "back": "Moshi."
+  },
+  {
+    "front": "¿Qué efecto técnico produce la sintaxis de flecha (->) en una expresión switch dentro de las versiones modernas de Java?",
+    "back": "Elimina el break."
+  },
+  {
+    "front": "¿Qué beneficio arquitectónico aporta la implementación de una biblioteca de tipo Event Bus en la comunicación interna?",
+    "back": "Reduce código extra."
+  },
+  {
+    "front": "¿Cómo se define técnicamente una columna con incremento automático en una tabla de base de datos SQLite?",
+    "back": "PRIMARY KEY AUTOINCREMENT."
+  },
+  {
+    "front": "¿Qué criterio evaluaría como prioritario para implementar Edge AI en una fábrica con baja conectividad?",
+    "back": "Baja latencia de respuesta."
+  },
+  {
+    "front": "¿Qué análisis técnico explica la eficiencia de NumPy frente a las listas nativas de Python?",
+    "back": "Uso de arreglos homogéneos contiguos."
+  },
+  {
+    "front": "¿Qué análisis técnico explica la ventaja de usar la cuantización de post-entrenamiento en modelos móviles?",
+    "back": "Reduce precisión por menor latencia."
+  },
+  {
+    "front": "¿Qué análisis justifica el uso de validación cruzada en lugar de una simple partición de datos?",
+    "back": "Mejora estimación del desempeño."
+  },
+  {
+    "front": "¿Qué acción aplicaría para gestionar valores faltantes en un dataset antes de entrenar un modelo en Python?",
+    "back": "Imputación de valores medios."
+  },
+  {
+    "front": "¿Cómo aplicaría el preprocesamiento de audio en Teachable Machine para mejorar la detección de comandos?",
+    "back": "Grabación de ruido de fondo."
+  },
+  {
+    "front": "¿Qué ventaja evaluaría como la más relevante de Google Colab para equipos de investigación en IA?",
+    "back": "Colaboración en tiempo real."
+  },
+  {
+    "front": "¿Qué técnica evaluaría como la más eficiente para reducir el peso de un modelo al exportarlo a TF Lite?",
+    "back": "Cuantización de los pesos."
+  },
+  {
+    "front": "¿Qué característica de hardware permite a la Raspberry Pi ejecutar acciones de control físico tras la inferencia?",
+    "back": "Integración de pines GPIO para señales de salida."
+  },
+  {
+    "front": "¿Qué tipo de modelo evaluaría como el más idóneo en Teachable Machine para reconocer gestos corporales?",
+    "back": "Modelos de posturas."
+  },
+  {
+    "front": "¿Qué análisis explica la función del sistema operativo Raspberry Pi OS en el despliegue de modelos de IA?",
+    "back": "Gestión de hardware y drivers."
+  },
+  {
+    "front": "¿Qué criterio técnico justifica el uso de GPU en Google Colab para entrenar redes neuronales?",
+    "back": "Procesamiento paralelo de tensores."
+  },
+  {
+    "front": "¿Qué tipo de gráfico aplicaría en Matplotlib para analizar la correlación entre dos variables numéricas?",
+    "back": "Diagrama de dispersión."
+  },
+  {
+    "front": "¿Qué etiqueta de HTML aplicaría para integrar TensorFlow.js en una página web sin usar gestores de paquetes?",
+    "back": "<script src=\"url\">"
+  },
+  {
+    "front": "¿Qué estructura de Pandas evaluaría como la más adecuada para manejar tablas de datos multidimensionales?",
+    "back": "DataFrames indexados."
+  },
+  {
+    "front": "En React, ¿qué mecanismo permite actualizar un contador y provocar una nueva renderización?",
+    "back": "Utilizar la función de actualización de useState."
+  },
+  {
+    "front": "¿Qué Hook permite conservar una referencia mutable sin provocar una renderización al modificarla?",
+    "back": "useRef."
+  },
+  {
+    "front": "En Express, ¿qué método registra una ruta que recibe datos para crear un recurso?",
+    "back": "app.post()."
+  },
+  {
+    "front": "¿Qué código HTTP indica que un recurso se creó correctamente?",
+    "back": "201."
+  },
+  {
+    "front": "¿Qué comando de Git permite preparar un archivo modificado para el siguiente commit?",
+    "back": "git add archivo."
+  },
+  {
+    "front": "¿Qué práctica permite verificar la autenticidad de un JWT firmado en el backend?",
+    "back": "Verificar su firma y sus claims relevantes."
+  },
+  {
+    "front": "¿Qué mecanismo de Docker permite conservar datos de una base de datos al reemplazar un contenedor?",
+    "back": "Un volumen persistente."
+  },
+  {
+    "front": "¿Qué método de Sequelize permite recuperar todos los registros de un modelo?",
+    "back": "findAll()."
+  },
+  {
+    "front": "¿Qué función de Express permite interpretar cuerpos de solicitudes con formato JSON?",
+    "back": "express.json()."
+  },
+  {
+    "front": "¿Qué ventaja aporta la división del código de una SPA mediante carga diferida?",
+    "back": "Reduce el código necesario en la carga inicial."
+  },
+  {
+    "front": "En Arduino, ¿qué función permite leer el valor de un sensor analógico?",
+    "back": "analogRead()."
+  },
+  {
+    "front": "¿Qué protocolo de comunicación emplea típicamente las líneas SDA y SCL?",
+    "back": "I2C."
+  },
+  {
+    "front": "¿Qué componente permite activar una carga eléctrica mediante una señal de control, con aislamiento entre circuitos si se utiliza un relé electromecánico?",
+    "back": "Un relé electromecánico."
+  },
+  {
+    "front": "¿Qué mecanismo utiliza MQTT para distribuir mensajes entre dispositivos IoT?",
+    "back": "Publicación y suscripción mediante temas."
+  },
+  {
+    "front": "¿Qué medida mejora la seguridad de un dispositivo IoT recién instalado?",
+    "back": "Cambiar las credenciales predeterminadas y actualizar el firmware."
+  },
+  {
+    "front": "¿Qué función de Arduino configura un pin como entrada o salida?",
+    "back": "pinMode()."
+  },
+  {
+    "front": "¿Qué tecnología resulta apropiada para enviar pequeños datos de sensores a largas distancias con bajo consumo?",
+    "back": "LoRaWAN."
+  },
+  {
+    "front": "¿Qué tipo de sensor permite medir la humedad del suelo en un sistema de riego inteligente?",
+    "back": "Sensor de humedad del suelo."
+  },
+  {
+    "front": "En una Raspberry Pi, ¿qué interfaz permite controlar un LED mediante software?",
+    "back": "GPIO."
+  },
+  {
+    "front": "¿Qué resultado produce una puerta lógica AND de dos entradas cuando ambas están en nivel alto?",
+    "back": "Nivel alto."
+  },
+  {
+    "front": "¿Qué método del ciclo de vida de una Activity se utiliza normalmente para realizar su inicialización al crearla?",
+    "back": "onCreate()."
+  },
+  {
+    "front": "¿Qué componente de Android permite mostrar eficientemente listas extensas reutilizando vistas?",
+    "back": "RecyclerView."
+  },
+  {
+    "front": "¿Qué anotación de Retrofit permite sustituir un parámetro dentro de la ruta de una URL?",
+    "back": "@Path."
+  },
+  {
+    "front": "¿Qué permiso debe declarar una aplicación Android para acceder a Internet?",
+    "back": "android.permission.INTERNET."
+  },
+  {
+    "front": "¿Qué método de Retrofit permite ejecutar una solicitud Call de manera asíncrona?",
+    "back": "enqueue()."
+  },
+  {
+    "front": "¿Qué recurso permite definir textos reutilizables y facilitar la traducción de una app Android?",
+    "back": "strings.xml."
+  },
+  {
+    "front": "¿Qué anotación de Room identifica una clase como una tabla de base de datos?",
+    "back": "@Entity."
+  },
+  {
+    "front": "¿Qué formato se utiliza habitualmente para publicar una aplicación nueva en Google Play?",
+    "back": "Android App Bundle (AAB)."
+  },
+  {
+    "front": "¿Qué mecanismo permite recuperar un dato de tipo String enviado mediante un extra de Intent?",
+    "back": "getStringExtra()."
+  },
+  {
+    "front": "¿Qué unidad de Android es adecuada para definir tamaños de texto respetando la escala de fuente del usuario?",
+    "back": "sp."
+  },
+  {
+    "front": "¿Qué método de Pandas permite identificar valores faltantes en un DataFrame?",
+    "back": "isna()."
+  },
+  {
+    "front": "¿Qué técnica permite separar datos para evaluar un modelo con ejemplos no utilizados durante su entrenamiento?",
+    "back": "Dividir los datos en entrenamiento y prueba."
+  },
+  {
+    "front": "¿Qué problema ocurre cuando una red neuronal aprende demasiado los detalles del entrenamiento y generaliza mal?",
+    "back": "Sobreajuste."
+  },
+  {
+    "front": "¿Qué métrica mide la proporción de positivos reales que un clasificador detecta correctamente?",
+    "back": "Recall o sensibilidad."
+  },
+  {
+    "front": "¿Qué técnica transforma variables numéricas para que tengan media cero y desviación estándar uno (si su varianza no es nula)?",
+    "back": "Estandarización."
+  },
+  {
+    "front": "¿Qué tipo de red neuronal resulta especialmente adecuada para extraer patrones espaciales en imágenes?",
+    "back": "Una red neuronal convolucional (CNN)."
+  },
+  {
+    "front": "¿Qué función de NumPy permite conocer las dimensiones de un arreglo mediante un atributo?",
+    "back": "shape."
+  },
+  {
+    "front": "¿Qué ventaja aporta ejecutar inferencias localmente con TensorFlow Lite en un dispositivo Edge?",
+    "back": "Reduce la dependencia de la conexión a Internet."
+  },
+  {
+    "front": "En Teachable Machine, ¿qué práctica favorece la generalización de un clasificador de imágenes?",
+    "back": "Recolectar ejemplos variados y representativos por clase."
+  },
+  {
+    "front": "¿Qué herramienta permite visualizar los aciertos y errores por clase de un modelo de clasificación?",
+    "back": "Matriz de confusión."
+  }
+]
