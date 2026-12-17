@@ -1,0 +1,937 @@
+[
+  {
+    "pregunta": "¿Qué análisis técnico distingue a las SPA de las aplicaciones web tradicionales respecto a la navegación?",
+    "respuesta_correcta": "A. Actualiza el contenido sin recargar la página web.",
+    "demas_respuestas": [
+      "B. Carga todos los estilos CSS en cada clic del menú.",
+      "C. Requiere una conexión constante al servidor remoto.",
+      "D. Solicita un nuevo archivo HTML en cada navegación.",
+      "E. Elimina el uso de estados para gestionar la lógica."
+    ]
+  },
+  {
+    "pregunta": "¿Qué análisis permite distinguir el uso de Props frente al State en un componente de React?",
+    "respuesta_correcta": "D. Props son externas y State es interno del componente.",
+    "demas_respuestas": [
+      "A. Ambos gestionan los datos globales de toda la página.",
+      "B. State se recibe del padre y Props se crean en el hijo.",
+      "C. Props cambian con el tiempo y State es de tipo fijo.",
+      "E. Props son privadas y State es público para otras apps."
+    ]
+  },
+  {
+    "pregunta": "¿Cómo aplicaría el comando git status para verificar la preparación de una entrega de código?",
+    "respuesta_correcta": "E. Muestra los archivos modificados y el área de staging.",
+    "demas_respuestas": [
+      "A. Envía los commits realizados hacia el servidor de GitHub.",
+      "B. Crea una rama nueva para trabajar en una funcionalidad.",
+      "C. Guarda los cambios actuales en el historial del proyecto.",
+      "D. Borra los archivos que no están siendo rastreados por git."
+    ]
+  },
+  {
+    "pregunta": "¿Qué análisis justifica el rendimiento de Node.js al gestionar múltiples peticiones simultáneas en un servidor?",
+    "respuesta_correcta": "A. Es asíncrono y gestiona un bucle de eventos único.",
+    "demas_respuestas": [
+      "B. Compila el código de JavaScript a binario nativo.",
+      "C. Delega el procesamiento al motor de la base de datos.",
+      "D. Crea un hilo de ejecución por cada petición nueva.",
+      "E. Ejecuta la lógica dentro de la memoria caché alta."
+    ]
+  },
+  {
+    "pregunta": "¿Cómo aplicaría la librería Helmet en Express para mejorar la seguridad de una aplicación web?",
+    "respuesta_correcta": "A. Configura cabeceras HTTP para prevenir vulnerabilidades.",
+    "demas_respuestas": [
+      "B. Cifra los mensajes que se envían por los sockets de red.",
+      "C. Genera un log detallado de cada error del servidor Node.",
+      "D. Limpia los archivos temporales del sistema de archivos.",
+      "E. Valida que el cuerpo de la petición contenga datos JSON."
+    ]
+  },
+  {
+    "pregunta": "¿Qué efecto técnico produce el paso de un arreglo vacío [] en el segundo argumento del Hook useEffect?",
+    "respuesta_correcta": "C. El efecto se ejecuta una única vez al montar el componente.",
+    "demas_respuestas": [
+      "A. Se bloquea la renderización de los elementos secundarios app.",
+      "B. El componente se destruye automáticamente tras cinco segundos.",
+      "D. La función se dispara en cada actualización del estado local.",
+      "E. Se reinicia la memoria caché del navegador de forma interna."
+    ]
+  },
+  {
+    "pregunta": "¿Cómo aplicaría el comando git rebase para mantener un historial de commits limpio en un proyecto colaborativo?",
+    "respuesta_correcta": "D. Reorganiza los commits para lograr una línea única.",
+    "demas_respuestas": [
+      "A. Elimina los cambios del área de staging del proyecto.",
+      "B. Fusiona las ramas creando un commit de integración.",
+      "C. Sincroniza el código local con el servidor remoto.",
+      "E. Crea una copia del repositorio en una rama alterna."
+    ]
+  },
+  {
+    "pregunta": "¿Qué instrucción de Dockerfile aplicaría para establecer el comando inicial al encender un contenedor?",
+    "respuesta_correcta": "D. Definir el punto de entrada con la instrucción CMD.",
+    "demas_respuestas": [
+      "A. Exponer el puerto con la instrucción de tipo OPEN.",
+      "B. Copiar los archivos con la instrucción de tipo ADD.",
+      "C. Establecer la base con la instrucción de tipo FROM.",
+      "E. Instalar las librerías con la instrucción tipo RUN."
+    ]
+  },
+  {
+    "pregunta": "¿Qué decisión técnica aplicaría para capturar el valor de un input en un formulario controlado de React?",
+    "respuesta_correcta": "E. Vincular el atributo value a una variable de useState().",
+    "demas_respuestas": [
+      "A. Crear una referencia de tipo useRef() para leer el valor.",
+      "B. Acceder directamente al nodo del DOM mediante un selector.",
+      "C. Utilizar una variable global definida en el archivo main.",
+      "D. Esperar al evento onSubmit para leer los datos del campo."
+    ]
+  },
+  {
+    "pregunta": "¿Cómo aplicaría una migración en Sequelize para añadir una columna nueva a una tabla existente en producción?",
+    "respuesta_correcta": "D. Ejecutar up en el archivo de migración generado.",
+    "demas_respuestas": [
+      "A. Borrar la tabla y crearla nuevamente con el campo.",
+      "B. Modificar el archivo config.json de la base de datos.",
+      "C. Reiniciar el servidor de Node para cargar cambios.",
+      "E. Sincronizar el modelo usando el método sync() raw."
+    ]
+  },
+  {
+    "pregunta": "¿Cómo evaluaría el uso de Docker Compose en una aplicación que requiere un servidor y una base de datos?",
+    "respuesta_correcta": "C. Permite orquestar múltiples servicios en un archivo.",
+    "demas_respuestas": [
+      "A. Aumenta la velocidad de conexión de la red externa.",
+      "B. Garantiza que los datos se guarden en la memoria RAM.",
+      "D. Sustituye el código fuente del proyecto del backend.",
+      "E. Elimina la necesidad de crear imágenes para la API."
+    ]
+  },
+  {
+    "pregunta": "¿Qué análisis justifica la integración de JWT para la gestión de la autenticación en aplicaciones?",
+    "respuesta_correcta": "C. Permite transmitir información segura mediante un token.",
+    "demas_respuestas": [
+      "A. Almacena las contraseñas en texto plano en el cliente.",
+      "B. Elimina la necesidad de enviar credenciales al inicio.",
+      "D. Valida que el servidor tenga una conexión de internet.",
+      "E. Cifra la base de datos completa para evitar el acceso."
+    ]
+  },
+  {
+    "pregunta": "¿Qué análisis técnico justifica el uso de la rama develop en lugar de integrar directamente sobre la rama main?",
+    "respuesta_correcta": "B. Permite integrar funciones sin afectar la estabilidad.",
+    "demas_respuestas": [
+      "A. Reduce la necesidad de realizar pruebas en el local.",
+      "C. Evita que los desarrolladores creen ramas de feature.",
+      "D. Garantiza que el código en producción se migre rápido.",
+      "E. Asegura que el historial de commits sea comprimido."
+    ]
+  },
+  {
+    "pregunta": "¿Cómo evaluaría el uso del DOM virtual en React frente a la manipulación directa del DOM del navegador?",
+    "respuesta_correcta": "D. Optimiza el rendimiento actualizando solo lo mínimo.",
+    "demas_respuestas": [
+      "A. Elimina componentes pesados para liberar memoria PC.",
+      "B. Recarga el sitio completo al cambiar cualquier dato.",
+      "C. Almacena los elementos en el disco duro del sistema.",
+      "E. Convierte las etiquetas en objetos de tipo binario."
+    ]
+  },
+  {
+    "pregunta": "¿Qué acción técnica es necesaria para habilitar la autenticación de una máquina local en GitHub sin usar contraseñas?",
+    "respuesta_correcta": "A. Registrar una llave SSH pública en el perfil web.",
+    "demas_respuestas": [
+      "B. Ejecutar el comando git remote add origin master.",
+      "C. Modificar el archivo config del directorio git-set.",
+      "D. Clonar el repositorio mediante el protocolo HTTPS.",
+      "E. Configurar un token de acceso personal en el shell."
+    ]
+  },
+  {
+    "pregunta": "¿Qué estado lógico garantiza una resistencia pull-down en un pin de entrada en reposo?",
+    "respuesta_correcta": "A. Nivel bajo.",
+    "demas_respuestas": [
+      "B. Nivel alto.",
+      "C. Nivel flot.",
+      "D. Nivel nulo.",
+      "E. Nivel dual."
+    ]
+  },
+  {
+    "pregunta": "¿Qué componente digital permite almacenar un bit de información para registros y contadores?",
+    "respuesta_correcta": "C. Flip-Flop.",
+    "demas_respuestas": [
+      "A. Decodific.",
+      "B. Sumadores.",
+      "D. Multiplex.",
+      "E. Inversión."
+    ]
+  },
+  {
+    "pregunta": "¿Cuál es una de las vulnerabilidades más críticas en dispositivos IoT recién instalados?",
+    "respuesta_correcta": "A. Claves fábrica.",
+    "demas_respuestas": [
+      "B. Antenas cobre.",
+      "C. Chasis metal.",
+      "D. Cables datos.",
+      "E. Sensores humo."
+    ]
+  },
+  {
+    "pregunta": "¿Qué plataforma de Google se utiliza para sincronizar datos en tiempo real mediante NoSQL?",
+    "respuesta_correcta": "E. Firebase.",
+    "demas_respuestas": [
+      "A. AWSCloud.",
+      "B. AzureHub.",
+      "C. BlynkApp.",
+      "D. ThingSpe."
+    ]
+  },
+  {
+    "pregunta": "¿Qué concepto define la integración de sensores y analítica en procesos de manufactura?",
+    "respuesta_correcta": "C. Industria 4.0.",
+    "demas_respuestas": [
+      "A. Agricultura 2.",
+      "B. Educación 1.",
+      "D. Medicina 5.0.",
+      "E. Comercio 3.0."
+    ]
+  },
+  {
+    "pregunta": "¿Qué dispositivo transforma una magnitud física en una señal eléctrica para su procesamiento?",
+    "respuesta_correcta": "A. Sensor.",
+    "demas_respuestas": ["B. Buzzer.", "C. Router.", "D. Motor.", "E. Enlace."]
+  },
+  {
+    "pregunta": "¿Qué tipo de transmisión caracteriza a la comunicación UART entre dos microcontroladores?",
+    "respuesta_correcta": "B. Asíncrona.",
+    "demas_respuestas": [
+      "A. Síncrona.",
+      "C. Paralela.",
+      "D. Wireless.",
+      "E. Óptica."
+    ]
+  },
+  {
+    "pregunta": "¿Cuál es el sistema operativo oficial basado en Debian diseñado para la Raspberry Pi?",
+    "respuesta_correcta": "B. Raspberry Pi OS.",
+    "demas_respuestas": [
+      "A. LibreELEC Media.",
+      "C. Android TV Cloud.",
+      "D. Windows IoT Core.",
+      "E. Ubuntu Desktop L."
+    ]
+  },
+  {
+    "pregunta": "¿Qué configuración del multímetro es crítica para medir la corriente sin dañar el fusible?",
+    "respuesta_correcta": "A. En serie.",
+    "demas_respuestas": [
+      "B. A tierra.",
+      "C. De malla.",
+      "D. Flotante.",
+      "E. Paralelo."
+    ]
+  },
+  {
+    "pregunta": "¿Qué puerta lógica genera un estado alto solo si todas sus entradas son estrictamente bajas?",
+    "respuesta_correcta": "E. NOR",
+    "demas_respuestas": ["A. ORS", "B. AND", "C. NOT", "D. XOR"]
+  },
+  {
+    "pregunta": "¿Qué comando de Arduino activa una resistencia interna para estabilizar un pin de entrada?",
+    "respuesta_correcta": "A. INPUT_PULLUP",
+    "demas_respuestas": [
+      "B. DIGITAL_WRIT",
+      "C. ANALOG_READ_",
+      "D. INPUT_FILTER",
+      "E. OUTPUT_HIGH_"
+    ]
+  },
+  {
+    "pregunta": "¿Qué componente es necesario para que una app de Blynk se conecte con el hardware físico?",
+    "respuesta_correcta": "D. Token.",
+    "demas_respuestas": ["A. Audio.", "B. Video.", "C. Módem.", "E. Cable."]
+  },
+  {
+    "pregunta": "¿Qué tecnología inalámbrica de corto alcance y bajo consumo es común en domótica de mallas?",
+    "respuesta_correcta": "D. Zigbee.",
+    "demas_respuestas": [
+      "A. Access Point.",
+      "B. Infrarrojo.",
+      "C. LoRaNW.",
+      "E. Bluetooth."
+    ]
+  },
+  {
+    "pregunta": "¿Qué vertical de ciudad inteligente permite optimizar el flujo vehicular mediante nodos sensores?",
+    "respuesta_correcta": "D. Gestión de tráfico.",
+    "demas_respuestas": [
+      "A. Control de energía.",
+      "B. Riego automatizado.",
+      "C. Alarma de incendio.",
+      "E. Manejo de residuos."
+    ]
+  },
+  {
+    "pregunta": "¿Qué señal de selección permite al maestro comunicarse con un esclavo específico en SPI?",
+    "respuesta_correcta": "B. Slave Select.",
+    "demas_respuestas": [
+      "A. Reset Lining.",
+      "C. Clock Pulses.",
+      "D. Data Readied.",
+      "E. Master Output."
+    ]
+  },
+  {
+    "pregunta": "¿Qué componente de la arquitectura de Android actúa como una interfaz genérica que permite la independencia del hardware?",
+    "respuesta_correcta": "A. Hardware Abstraction Layer.",
+    "demas_respuestas": [
+      "B. Application Framework Layer.",
+      "C. Linux Kernel Architecture.",
+      "D. Native Library Interfaces.",
+      "E. Dalvik Execution Component."
+    ]
+  },
+  {
+    "pregunta": "¿Cuál es el propósito fundamental del uso de colores y tipografías según las guías de Material Design?",
+    "respuesta_correcta": "D. Identidad y jerarquía.",
+    "demas_respuestas": [
+      "A. Velocidad y respuesta.",
+      "B. Datos y persistencia.",
+      "C. Cifrado y seguridad.",
+      "E. Espacio y dimensión."
+    ]
+  },
+  {
+    "pregunta": "¿Qué imperativo técnico de persistencia obliga a Gradle a restringir los outputs de sus tareas exclusivamente a elementos del sistema de archivos?",
+    "respuesta_correcta": "C. Escritura física en disco.",
+    "demas_respuestas": [
+      "A. Validación de red remota.",
+      "B. Gestión de memoria volátil.",
+      "D. Carga de librerías nativas.",
+      "E. Cifrado de flujos binarios."
+    ]
+  },
+  {
+    "pregunta": "¿Qué nivel de elevación en DP recomienda Material Design para elementos modales o superpuestos como los diálogos?",
+    "respuesta_correcta": "A. 6-24dp.",
+    "demas_respuestas": ["B. 1-2dp.", "C. 0-4dp.", "D. 55-80dp.", "E. 30-50dp."]
+  },
+  {
+    "pregunta": "¿Qué ventaja técnica justifica el uso de ConstraintLayout para el diseño de interfaces de usuario altamente complejas?",
+    "respuesta_correcta": "D. Optimiza el árbol.",
+    "demas_respuestas": [
+      "A. Añade animaciones.",
+      "B. Gestiona el SQL.",
+      "C. Crea iconos base.",
+      "E. Cifra los diseños."
+    ]
+  },
+  {
+    "pregunta": "¿Cuál es la representación estandarizada de un artefacto dentro de un sistema de administración de dependencias de Maven?",
+    "respuesta_correcta": "E. group:artifact:version.",
+    "demas_respuestas": [
+      "A. system:component:patch.",
+      "B. source:library:buildid.",
+      "C. package:module:release.",
+      "D. vendor:software:update."
+    ]
+  },
+  {
+    "pregunta": "¿Qué mecanismo de seguridad impide que una aplicación acceda directamente a los datos privados de otra aplicación?",
+    "respuesta_correcta": "C. Aislamiento sandbox.",
+    "demas_respuestas": [
+      "A. Validación de Google.",
+      "B. Permiso de internet.",
+      "D. Firma del desarrollador.",
+      "E. Cifrado de la base."
+    ]
+  },
+  {
+    "pregunta": "¿Qué anotación de Retrofit se aplica para enviar un objeto completo dentro del cuerpo de una solicitud HTTP POST?",
+    "respuesta_correcta": "A. @Body.",
+    "demas_respuestas": ["B. @Field.", "C. @Path.", "D. @Query.", "E. @Header."]
+  },
+  {
+    "pregunta": "¿Cuál es el costo del pago único requerido para registrar una cuenta de desarrollador en Google Play Console?",
+    "respuesta_correcta": "C. 25 USD.",
+    "demas_respuestas": ["A. 10 USD.", "B. 50 USD.", "D. 05 USD.", "E. 99 USD."]
+  },
+  {
+    "pregunta": "¿Qué método de la clase Intent se debe aplicar para transferir datos complejos convertidos a colecciones hacia otra actividad?",
+    "respuesta_correcta": "D. putExtra()",
+    "demas_respuestas": [
+      "A. addFlags()",
+      "B. setType()",
+      "C. setAction()",
+      "E. setData()"
+    ]
+  },
+  {
+    "pregunta": "¿En qué versión de Android se anunció oficialmente el reemplazo de Dalvik VM por la nueva máquina virtual ART?",
+    "respuesta_correcta": "D. Android L.",
+    "demas_respuestas": [
+      "A. Android G.",
+      "B. Android K.",
+      "C. Android J.",
+      "E. Android M."
+    ]
+  },
+  {
+    "pregunta": "¿Qué librería moderna de Square se recomienda para la serialización eficiente de JSON orientada a proyectos en Kotlin?",
+    "respuesta_correcta": "A. Moshi.",
+    "demas_respuestas": ["B. OkHttp.", "C. Volley.", "D. Gson.", "E. Retrofit."]
+  },
+  {
+    "pregunta": "¿Qué efecto técnico produce la sintaxis de flecha (->) en una expresión switch dentro de las versiones modernas de Java?",
+    "respuesta_correcta": "B. Elimina el break.",
+    "demas_respuestas": [
+      "A. Define un yield.",
+      "C. Añade un default.",
+      "D. Crea un retorno.",
+      "E. Inicia un bucle."
+    ]
+  },
+  {
+    "pregunta": "¿Qué beneficio arquitectónico aporta la implementación de una biblioteca de tipo Event Bus en la comunicación interna?",
+    "respuesta_correcta": "D. Reduce código extra.",
+    "demas_respuestas": [
+      "A. Aumenta la latencia.",
+      "B. Gestiona el Wi-Fi.",
+      "C. Cifra los paquetes.",
+      "E. Crea tablas SQL."
+    ]
+  },
+  {
+    "pregunta": "¿Cómo se define técnicamente una columna con incremento automático en una tabla de base de datos SQLite?",
+    "respuesta_correcta": "C. PRIMARY KEY AUTOINCREMENT.",
+    "demas_respuestas": [
+      "A. PRIMARY KEY INCREMENTAL.",
+      "B. PRIMARY KEY IDENTITY.",
+      "D. PRIMARY KEY SEQUENCE.",
+      "E. PRIMARY KEY SERIALIZED."
+    ]
+  },
+  {
+    "pregunta": "¿Qué criterio evaluaría como prioritario para implementar Edge Al en una fábrica con baja conectividad?",
+    "respuesta_correcta": "D. Baja latencia de respuesta.",
+    "demas_respuestas": [
+      "A. Diseño de interfaces web.",
+      "B. Alta capacidad de disco SSD.",
+      "C. Acceso a servicios de cloud.",
+      "E. Uso de lenguajes tipo Java."
+    ]
+  },
+  {
+    "pregunta": "¿Qué análisis técnico explica la eficiencia de NumPy frente a las listas nativas de Python?",
+    "respuesta_correcta": "A. Uso de arreglos homogéneos contiguos.",
+    "demas_respuestas": [
+      "B. Almacenamiento de punteros indexados.",
+      "C. Eliminación de la recursividad local.",
+      "D. Gestión de memoria de objetos mixtos.",
+      "E. Soporte para tipos de datos dinámicos."
+    ]
+  },
+  {
+    "pregunta": "¿Qué análisis técnico explica la ventaja de usar la cuantización de post-entrenamiento en modelos móviles?",
+    "respuesta_correcta": "D. Reduce precisión por menor latencia.",
+    "demas_respuestas": [
+      "A. Cambia pesos por mayor estabilidad.",
+      "B. Borra datos por menor conectividad.",
+      "C. Aumenta tamaño por mayor seguridad.",
+      "E. Elimina capas por menor complejidad."
+    ]
+  },
+  {
+    "pregunta": "¿Qué análisis justifica el uso de validación cruzada en lugar de una simple partición de datos?",
+    "respuesta_correcta": "D. Mejora estimación del desempeño.",
+    "demas_respuestas": [
+      "A. Elimina necesidad de datos test.",
+      "B. Reduce tiempo de entrenamiento.",
+      "C. Cambia arquitectura de la red.",
+      "E. Aumenta precisión del modelo."
+    ]
+  },
+  {
+    "pregunta": "¿Qué acción aplicaría para gestionar valores faltantes en un dataset antes de entrenar un modelo en Python?",
+    "respuesta_correcta": "B. Imputación de valores medios.",
+    "demas_respuestas": [
+      "A. Cifrado de las celdas vacías.",
+      "C. Duplicación de registros nulos.",
+      "D. Eliminación de columnas clave.",
+      "E. Cambio de tipos de datos a str."
+    ]
+  },
+  {
+    "pregunta": "¿Cómo aplicaría el preprocesamiento de audio en Teachable Machine para mejorar la detección de comandos?",
+    "respuesta_correcta": "E. Grabación de ruido de fondo.",
+    "demas_respuestas": [
+      "A. Filtrado de ecos de red.",
+      "B. Cambio de tono del sonido.",
+      "C. Uso de micrófonos USB.",
+      "D. Aumento del volumen de voz."
+    ]
+  },
+  {
+    "pregunta": "¿Qué ventaja evaluaría como la más relevante de Google Colab para equipos de investigación en IA?",
+    "respuesta_correcta": "A. Colaboración en tiempo real.",
+    "demas_respuestas": [
+      "B. Eliminación de red internet.",
+      "C. Uso de licencias de pago.",
+      "D. Acceso a discos físicos SSD.",
+      "E. Soporte de hardware tipo PLC."
+    ]
+  },
+  {
+    "pregunta": "¿Qué técnica evaluaría como la más eficiente para reducir el peso de un modelo al exportarlo a TF Lite?",
+    "respuesta_correcta": "A. Cuantización de los pesos.",
+    "demas_respuestas": [
+      "B. Poda de neuronas muertas.",
+      "C. Cambio de formato a JSON.",
+      "D. Aumento de capas ocultas.",
+      "E. Eliminación de sesgos."
+    ]
+  },
+  {
+    "pregunta": "¿Qué característica de hardware permite a la Raspberry Pi ejecutar acciones de control físico tras la inferencia?",
+    "respuesta_correcta": "B. Integración de pines GPIO para señales de salida.",
+    "demas_respuestas": [
+      "A. Conexión a bases de datos relacionales de nube.",
+      "C. Soporte de video inalámbrico de alta resolución.",
+      "D. Gestión de interfaces gráficas de alta densidad.",
+      "E. Expansión de memoria virtual mediante partición."
+    ]
+  },
+  {
+    "pregunta": "¿Qué tipo de modelo evaluaría como el más idóneo en Teachable Machine para reconocer gestos corporales?",
+    "respuesta_correcta": "B. Modelos de posturas.",
+    "demas_respuestas": [
+      "A. Modelos de audios.",
+      "C. Modelos de imágenes.",
+      "D. Modelos de videos.",
+      "E. Modelos de textos."
+    ]
+  },
+  {
+    "pregunta": "¿Qué análisis explica la función del sistema operativo Raspberry Pi OS en el despliegue de modelos de IA?",
+    "respuesta_correcta": "D. Gestión de hardware y drivers.",
+    "demas_respuestas": [
+      "A. Sustitución de memoria flash.",
+      "B. Entrenamiento de redes densas.",
+      "C. Control de tráfico de red IP.",
+      "E. Cifrado de modelos de TFLite."
+    ]
+  },
+  {
+    "pregunta": "¿Qué criterio técnico justifica el uso de GPU en Google Colab para entrenar redes neuronales?",
+    "respuesta_correcta": "A. Procesamiento paralelo de tensores.",
+    "demas_respuestas": [
+      "B. Almacenamiento de archivos binarios.",
+      "C. Compilación de código fuente nativo.",
+      "D. Cifrado de comunicaciones de la red.",
+      "E. Gestión de hilos de ejecución serial."
+    ]
+  },
+  {
+    "pregunta": "¿Qué tipo de gráfico aplicaría en Matplotlib para analizar la correlación entre dos variables numéricas?",
+    "respuesta_correcta": "A. Diagrama de dispersión.",
+    "demas_respuestas": [
+      "B. Histograma de frecuencias.",
+      "C. Gráfico de pastel nulo.",
+      "D. Mapa de calor estático.",
+      "E. Gráfico de barras fije."
+    ]
+  },
+  {
+    "pregunta": "¿Qué etiqueta de HTML aplicaría para integrar TensorFlow.js en una página web sin usar gestores de paquetes?",
+    "respuesta_correcta": "A. <script src=\"url\">",
+    "demas_respuestas": [
+      "B. <meta name=\"ia-model\">",
+      "C. <div id=\"tfjs-core\">",
+      "D. <iframe src=\"ia-app\">",
+      "E. <link rel=\"stylesheet\">"
+    ]
+  },
+  {
+    "pregunta": "¿Qué estructura de Pandas evaluaría como la más adecuada para manejar tablas de datos multidimensionales?",
+    "respuesta_correcta": "E. DataFrames indexados.",
+    "demas_respuestas": [
+      "A. Series lineales raw.",
+      "B. Tuplas de solo lectura.",
+      "C. Diccionarios nulos.",
+      "D. Listas dinámicas C."
+    ]
+  },
+  {
+    "pregunta": "En React, ¿qué mecanismo permite actualizar un contador y provocar una nueva renderización?",
+    "respuesta_correcta": "B. Utilizar la función de actualización de useState.",
+    "demas_respuestas": [
+      "A. Modificar directamente el DOM.",
+      "C. Cambiar una constante global.",
+      "D. Editar las props del padre.",
+      "E. Ejecutar git pull."
+    ]
+  },
+  {
+    "pregunta": "¿Qué Hook permite conservar una referencia mutable sin provocar una renderización al modificarla?",
+    "respuesta_correcta": "C. useRef.",
+    "demas_respuestas": [
+      "A. useEffect.",
+      "B. useState.",
+      "D. useContext.",
+      "E. useReducer."
+    ]
+  },
+  {
+    "pregunta": "En Express, ¿qué método registra una ruta que recibe datos para crear un recurso?",
+    "respuesta_correcta": "D. app.post().",
+    "demas_respuestas": [
+      "A. app.get().",
+      "B. app.delete().",
+      "C. app.listen().",
+      "E. app.disable()."
+    ]
+  },
+  {
+    "pregunta": "¿Qué código HTTP indica que un recurso se creó correctamente?",
+    "respuesta_correcta": "E. 201.",
+    "demas_respuestas": ["A. 200.", "Β. 400.", "C. 404.", "D. 500."]
+  },
+  {
+    "pregunta": "¿Qué comando de Git permite preparar un archivo modificado para el siguiente commit?",
+    "respuesta_correcta": "A. git add archivo.",
+    "demas_respuestas": [
+      "B. git push.",
+      "C. git log.",
+      "D. git clone.",
+      "E. git fetch."
+    ]
+  },
+  {
+    "pregunta": "¿Qué práctica permite verificar la autenticidad de un JWT firmado en el backend?",
+    "respuesta_correcta": "B. Verificar su firma y sus claims relevantes.",
+    "demas_respuestas": [
+      "A. Decodificar únicamente su contenido.",
+      "C. Guardar el token en texto plano.",
+      "D. Cambiar su fecha de expiración desde el cliente.",
+      "E. Eliminar la cabecera del token."
+    ]
+  },
+  {
+    "pregunta": "¿Qué mecanismo de Docker permite conservar datos de una base de datos al reemplazar un contenedor?",
+    "respuesta_correcta": "C. Un volumen persistente.",
+    "demas_respuestas": [
+      "A. Una etiqueta de imagen.",
+      "B. Un puerto expuesto.",
+      "D. Una variable CSS.",
+      "E. Una capa temporal del contenedor."
+    ]
+  },
+  {
+    "pregunta": "¿Qué método de Sequelize permite recuperar todos los registros de un modelo?",
+    "respuesta_correcta": "D. findAll().",
+    "demas_respuestas": [
+      "A. create().",
+      "B. destroy().",
+      "C. update().",
+      "E. save()."
+    ]
+  },
+  {
+    "pregunta": "¿Qué función de Express permite interpretar cuerpos de solicitudes con formato JSON?",
+    "respuesta_correcta": "E. express.json().",
+    "demas_respuestas": [
+      "A. express.static().",
+      "B. app.listen().",
+      "C. res.redirect().",
+      "D. res.sendFile()."
+    ]
+  },
+  {
+    "pregunta": "¿Qué ventaja aporta la división del código de una SPA mediante carga diferida?",
+    "respuesta_correcta": "A. Reduce el código necesario en la carga inicial.",
+    "demas_respuestas": [
+      "B. Elimina todas las peticiones HTTP.",
+      "C. Impide la navegación entre rutas.",
+      "D. Reemplaza las pruebas unitarias.",
+      "E. Obliga a descargar todos los módulos al inicio."
+    ]
+  },
+  {
+    "pregunta": "En Arduino, ¿qué función permite leer el valor de un sensor analógico?",
+    "respuesta_correcta": "B. analogRead().",
+    "demas_respuestas": [
+      "A. digitalWrite().",
+      "C. pinMode().",
+      "D. delay().",
+      "E. Serial.end()."
+    ]
+  },
+  {
+    "pregunta": "¿Qué protocolo de comunicación emplea típicamente las líneas SDA y SCL?",
+    "respuesta_correcta": "C. I2C.",
+    "demas_respuestas": ["A. UART.", "B. SPI.", "D. HTTP.", "E. PWM."]
+  },
+  {
+    "pregunta": "¿Qué componente permite activar una carga eléctrica mediante una señal de control, con aislamiento entre circuitos si se utiliza un relé electromecánico?",
+    "respuesta_correcta": "D. Un relé electromecánico.",
+    "demas_respuestas": [
+      "A. Una resistencia pull-down.",
+      "B. Un sensor de temperatura.",
+      "C. Un condensador de filtrado.",
+      "E. Un pulsador simple."
+    ]
+  },
+  {
+    "pregunta": "¿Qué mecanismo utiliza MQTT para distribuir mensajes entre dispositivos loT?",
+    "respuesta_correcta": "E. Publicación y suscripción mediante temas.",
+    "demas_respuestas": [
+      "A. Transferencia de archivos FTP.",
+      "B. Conexiones exclusivamente USB.",
+      "C. Consultas SQL directas.",
+      "D. Comunicación por pulsos analógicos."
+    ]
+  },
+  {
+    "pregunta": "¿Qué medida mejora la seguridad de un dispositivo loT recién instalado?",
+    "respuesta_correcta": "A. Cambiar las credenciales predeterminadas y actualizar el firmware.",
+    "demas_respuestas": [
+      "B. Compartir la clave de fábrica.",
+      "C. Deshabilitar la autenticación.",
+      "D. Exponer todos los puertos a Internet.",
+      "E. Mantener firmware vulnerable."
+    ]
+  },
+  {
+    "pregunta": "¿Qué función de Arduino configura un pin como entrada o salida?",
+    "respuesta_correcta": "B. pinMode().",
+    "demas_respuestas": [
+      "A. analogRead().",
+      "C. digitalRead().",
+      "D. millis().",
+      "E. Serial.print()."
+    ]
+  },
+  {
+    "pregunta": "¿Qué tecnología resulta apropiada para enviar pequeños datos de sensores a largas distancias con bajo consumo?",
+    "respuesta_correcta": "C. LoRaWAN.",
+    "demas_respuestas": ["A. HDMI.", "B. USB.", "D. NFC.", "E. VGA."]
+  },
+  {
+    "pregunta": "¿Qué tipo de sensor permite medir la humedad del suelo en un sistema de riego inteligente?",
+    "respuesta_correcta": "D. Sensor de humedad del suelo.",
+    "demas_respuestas": [
+      "A. Sensor de sonido.",
+      "B. Sensor de movimiento PIR.",
+      "C. Sensor de luz ambiental.",
+      "E. Sensor de efecto Hall."
+    ]
+  },
+  {
+    "pregunta": "En una Raspberry Pi, ¿qué interfaz permite controlar un LED mediante software?",
+    "respuesta_correcta": "E. GPIO.",
+    "demas_respuestas": [
+      "A. HDMI.",
+      "B. Ethernet.",
+      "C. Ranura microSD.",
+      "D. Conector de audio."
+    ]
+  },
+  {
+    "pregunta": "¿Qué resultado produce una puerta lógica AND de dos entradas cuando ambas están en nivel alto?",
+    "respuesta_correcta": "A. Nivel alto.",
+    "demas_respuestas": [
+      "B. Nivel bajo.",
+      "C. Alta impedancia obligatoria.",
+      "D. Una señal analógica variable.",
+      "E. Un estado indeterminado."
+    ]
+  },
+  {
+    "pregunta": "¿Qué método del ciclo de vida de una Activity se utiliza normalmente para realizar su inicialización al crearla?",
+    "respuesta_correcta": "B. onCreate().",
+    "demas_respuestas": [
+      "A. onDestroy().",
+      "C. onPause().",
+      "D. onStop().",
+      "E. onRestart()."
+    ]
+  },
+  {
+    "pregunta": "¿Qué componente de Android permite mostrar eficientemente listas extensas reutilizando vistas?",
+    "respuesta_correcta": "C. RecyclerView.",
+    "demas_respuestas": [
+      "A. TextView.",
+      "B. ImageView.",
+      "D. EditText.",
+      "E. ProgressBar."
+    ]
+  },
+  {
+    "pregunta": "¿Qué anotación de Retrofit permite sustituir un parámetro dentro de la ruta de una URL?",
+    "respuesta_correcta": "D. @Path.",
+    "demas_respuestas": [
+      "A. @Body.",
+      "B. @Header.",
+      "C. @Field.",
+      "E. @FormUrlEncoded."
+    ]
+  },
+  {
+    "pregunta": "¿Qué permiso debe declarar una aplicación Android para acceder a Internet?",
+    "respuesta_correcta": "E. android.permission.INTERNET.",
+    "demas_respuestas": [
+      "A. READ_CONTACTS.",
+      "B. CAMERA.",
+      "C. RECORD_AUDIO.",
+      "D. ACCESS_FINE_LOCATION."
+    ]
+  },
+  {
+    "pregunta": "¿Qué método de Retrofit permite ejecutar una solicitud Call de manera asíncrona?",
+    "respuesta_correcta": "A. enqueue().",
+    "demas_respuestas": [
+      "B. clone().",
+      "C. request().",
+      "D. isExecuted().",
+      "E. cancel()."
+    ]
+  },
+  {
+    "pregunta": "¿Qué recurso permite definir textos reutilizables y facilitar la traducción de una app Android?",
+    "respuesta_correcta": "B. strings.xml.",
+    "demas_respuestas": [
+      "A. AndroidManifest.xml.",
+      "C. build.gradle.",
+      "D. settings.gradle.",
+      "E. proguard-rules.pro."
+    ]
+  },
+  {
+    "pregunta": "¿Qué anotación de Room identifica una clase como una tabla de base de datos?",
+    "respuesta_correcta": "C. @Entity.",
+    "demas_respuestas": [
+      "A. @Query.",
+      "B. @Insert.",
+      "D. @Delete.",
+      "E. @Update."
+    ]
+  },
+  {
+    "pregunta": "¿Qué formato se utiliza habitualmente para publicar una aplicación nueva en Google Play?",
+    "respuesta_correcta": "D. Android App Bundle (AAB).",
+    "demas_respuestas": ["A. CSV.", "B. JAR.", "C. SQL.", "E. XML."]
+  },
+  {
+    "pregunta": "¿Qué mecanismo permite recuperar un dato de tipo String enviado mediante un extra de Intent?",
+    "respuesta_correcta": "E. getStringExtra().",
+    "demas_respuestas": [
+      "A. getAction().",
+      "B. getFlags().",
+      "C. getType().",
+      "D. getData()."
+    ]
+  },
+  {
+    "pregunta": "¿Qué unidad de Android es adecuada para definir tamaños de texto respetando la escala de fuente del usuario?",
+    "respuesta_correcta": "A. sp.",
+    "demas_respuestas": ["B. px.", "C. mm.", "D. in.", "E. dp exclusivamente."]
+  },
+  {
+    "pregunta": "¿Qué método de Pandas permite identificar valores faltantes en un DataFrame?",
+    "respuesta_correcta": "B. isna().",
+    "demas_respuestas": [
+      "A. sort_values().",
+      "C. to_csv().",
+      "D. rename().",
+      "E. merge()."
+    ]
+  },
+  {
+    "pregunta": "¿Qué técnica permite separar datos para evaluar un modelo con ejemplos no utilizados durante su entrenamiento?",
+    "respuesta_correcta": "C. Dividir los datos en entrenamiento y prueba.",
+    "demas_respuestas": [
+      "A. Duplicar las etiquetas.",
+      "B. Eliminar las variables de entrada.",
+      "D. Entrenar con todo y evaluar sobre los mismos registros.",
+      "E. Ordenar las columnas alfabéticamente."
+    ]
+  },
+  {
+    "pregunta": "¿Qué problema ocurre cuando una red neuronal aprende demasiado los detalles del entrenamiento y generaliza mal?",
+    "respuesta_correcta": "D. Sobreajuste.",
+    "demas_respuestas": [
+      "A. Normalización.",
+      "B. Cuantización.",
+      "C. Submuestreo de imagen.",
+      "E. Vectorización."
+    ]
+  },
+  {
+    "pregunta": "¿Qué métrica mide la proporción de positivos reales que un clasificador detecta correctamente?",
+    "respuesta_correcta": "E. Recall o sensibilidad.",
+    "demas_respuestas": [
+      "A. Exactitud global.",
+      "B. Error cuadrático medio.",
+      "C. Precisión positiva.",
+      "D. Inercia."
+    ]
+  },
+  {
+    "pregunta": "¿Qué técnica transforma variables numéricas para que tengan media cero y desviación estándar uno (si su varianza no es nula)?",
+    "respuesta_correcta": "A. Estandarización.",
+    "demas_respuestas": [
+      "B. Codificación one-hot.",
+      "C. Cuantización de pesos.",
+      "D. Eliminación de etiquetas.",
+      "E. Agrupamiento jerárquico."
+    ]
+  },
+  {
+    "pregunta": "¿Qué tipo de red neuronal resulta especialmente adecuada para extraer patrones espaciales en imágenes?",
+    "respuesta_correcta": "B. Una red neuronal convolucional (CNN).",
+    "demas_respuestas": [
+      "A. Una red exclusivamente recurrente.",
+      "C. Un árbol de decisión.",
+      "D. Una regresión lineal simple.",
+      "E. Un algoritmo de ordenamiento."
+    ]
+  },
+  {
+    "pregunta": "¿Qué función de NumPy permite conocer las dimensiones de un arreglo mediante un atributo?",
+    "respuesta_correcta": "C. shape.",
+    "demas_respuestas": ["A. dtype.", "B. size.", "D. sum().", "E. mean()."]
+  },
+  {
+    "pregunta": "¿Qué ventaja aporta ejecutar inferencias localmente con TensorFlow Lite en un dispositivo Edge?",
+    "respuesta_correcta": "D. Reduce la dependencia de la conexión a Internet.",
+    "demas_respuestas": [
+      "A. Exige enviar cada imagen a la nube.",
+      "B. Elimina la necesidad de un modelo.",
+      "C. Aumenta siempre la precisión.",
+      "E. Garantiza entrenamiento instantáneo."
+    ]
+  },
+  {
+    "pregunta": "En Teachable Machine, ¿qué práctica favorece la generalización de un clasificador de imágenes?",
+    "respuesta_correcta": "E. Recolectar ejemplos variados y representativos por clase.",
+    "demas_respuestas": [
+      "A. Usar una sola imagen por clase.",
+      "B. Entrenar solo con fondos idénticos.",
+      "C. Etiquetar todas las imágenes con la misma clase.",
+      "D. Evaluar exclusivamente los ejemplos de entrenamiento."
+    ]
+  },
+  {
+    "pregunta": "¿Qué herramienta permite visualizar los aciertos y errores por clase de un modelo de clasificación?",
+    "respuesta_correcta": "A. Matriz de confusión.",
+    "demas_respuestas": [
+      "B. Histograma de fechas.",
+      "C. Diagrama de Gantt.",
+      "D. Tabla de enrutamiento.",
+      "E. Gráfico de voltaje."
+    ]
+  }
+]

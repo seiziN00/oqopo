@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="es" data-theme="calm" data-mode="light">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Quiz · Flashcards</title>
+    <link rel="stylesheet" href="anqui.css" />
+    <link rel="stylesheet" href="quiz.css" />
+    <!-- Aplica tema y modo guardados antes del primer pintado para evitar parpadeos -->
+    <script src="theme-boot.js"></script>
+  </head>
+  <body>
+    <div class="app">
+      <header>
+        <div class="brand">
+          <a class="brand-link" href="index.html" aria-label="Volver a Flashcards">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path
+                d="m14.5 6-6 6 6 6"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.9"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+            </svg>
+            <h1>Quiz</h1>
+          </a>
+          <p id="quiz-progress-label">Cargando preguntas…</p>
+        </div>
+        <div class="toolbar">
+          <button
+            type="button"
+            class="btn-icon"
+            id="quiz-mode-btn"
+            aria-pressed="false"
+            aria-label="Cambiar a modo oscuro"
+            title="Cambiar a modo oscuro"
+          >
+            <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true" hidden>
+              <circle
+                cx="12"
+                cy="12"
+                r="4"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.7"
+              />
+              <path
+                d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M19.1 4.9l-1.8 1.8M6.7 17.3l-1.8 1.8"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.7"
+                stroke-linecap="round"
+              />
+            </svg>
+            <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true">
+              <path
+                d="M20 14.6A8.5 8.5 0 0 1 9.4 4a8.5 8.5 0 1 0 10.6 10.6Z"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.7"
+                stroke-linejoin="round"
+              />
+            </svg>
+          </button>
+          <button
+            type="button"
+            class="btn-ghost"
+            id="quiz-restart-btn"
+            hidden
+          >
+            Reiniciar
+          </button>
+        </div>
+      </header>
+
+      <!-- Estados de carga y error -->
+      <div class="quiz-status" id="quiz-status" role="status">
+        Cargando preguntas…
+      </div>
+
+      <!-- Contenedor de las preguntas de la página actual -->
+      <main class="quiz-list" id="quiz-list" hidden></main>
+
+      <!-- Navegación entre páginas -->
+      <nav class="quiz-nav" id="quiz-nav" hidden aria-label="Paginación del quiz">
+        <button type="button" class="btn-ghost" id="quiz-prev-btn">
+          Anterior
+        </button>
+        <span class="quiz-page-indicator" id="quiz-page-indicator"></span>
+        <button type="button" class="btn-primary" id="quiz-next-btn">
+          Siguiente
+        </button>
+      </nav>
+
+      <!-- Resultado final -->
+      <section
+        class="quiz-result"
+        id="quiz-result"
+        role="region"
+        aria-live="polite"
+        hidden
+      >
+        <p class="modal-eyebrow">Resultado final</p>
+        <p class="quiz-result-score" id="quiz-result-score">0%</p>
+        <p class="quiz-result-detail" id="quiz-result-detail"></p>
+        <ul class="quiz-review" id="quiz-review"></ul>
+        <button type="button" class="btn-primary" id="quiz-again-btn">
+          Volver a intentar
+        </button>
+      </section>
+    </div>
+
+    <script src="quiz.js"></script>
+  </body>
+</html>

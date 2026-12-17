@@ -738,3 +738,45 @@ textarea#match-input {
   color: var(--danger);
   border-color: var(--danger);
 }
+
+.btn-quiz {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  height: 2.4rem;
+  padding: 0 0.85rem;
+  border-radius: 8px;
+  font-size: 0.85rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  text-decoration: none;
+  color: var(--accent-contrast);
+  background: linear-gradient(135deg, var(--accent), var(--accent-hover));
+  border: 1px solid transparent;
+  box-shadow: 0 4px 14px var(--focus-ring);
+  transition:
+    transform 0.15s ease,
+    box-shadow 0.15s ease,
+    filter 0.15s ease;
+}
+
+.btn-quiz svg {
+  width: 1rem;
+  height: 1rem;
+}
+
+.btn-quiz:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 6px 18px var(--focus-ring);
+  filter: brightness(1.06);
+}
+
+.btn-quiz:active {
+  transform: translateY(0);
+}
+
+.btn-quiz:focus-visible {
+  outline: none;
+  box-shadow: 0 0 0 3px var(--focus-ring);
+}
