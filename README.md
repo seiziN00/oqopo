@@ -11,29 +11,48 @@ Aplicación web estática para estudiar con tarjetas de preguntas y respuestas. 
 - **Persistencia**: las tarjetas se guardan en `localStorage`.
 - **Temas**: cinco paletas (Calm, Fire, Tron, Obsidian, Kawaii) con variante clara y oscura, cada una persistida de forma independiente.
 - **Diseño responsive**: rejilla adaptable y manejo de textos largos con truncado por scroll y escalado de fuente.
+- **Modo Quiz**: página `quiz.html` que carga `quiz.json`, pagina 4 preguntas por pantalla y muestra el resultado final.
 
 ## Estructura del proyecto
 
 ```
-anqui.html   Estructura y modales
-anqui.css    Estilos, temas y variables de color
-anqui.js     Lógica de la aplicación
-data.json    Banco de preguntas de ejemplo
+index.html     Estructura y modales de las flashcards
+anqui.css      Estilos, temas y variables de color
+anqui.js       Lógica de las flashcards
+quiz.html      Página del cuestionario
+quiz.css       Estilos del cuestionario
+quiz.js        Lógica del cuestionario
+theme-boot.js  Aplica tema/modo antes del primer pintado
+data.json      Banco de preguntas (flashcards)
+quiz.json      Banco de preguntas del quiz
+server.js      Servidor estático de producción (Node)
+Procfile       Arranque en Railway
 ```
 
-## Uso
+## Uso local
 
-La carga de `data.json` usa `fetch`, por lo que no funciona abriendo el archivo con `file://`. Sirve el directorio con cualquier servidor estático:
+La carga de JSON usa `fetch`, por lo que no funciona abriendo el archivo con `file://`. Usa el servidor incluido:
 
 ```bash
-# Python
-python -m http.server 8000
+npm start          # http://localhost:3000
+```
 
-# Node.js
+O cualquier servidor estático:
+
+```bash
+python -m http.server 8000
 npx serve .
 ```
 
-Luego abre `http://localhost:8000` en el navegador.
+## Despliegue en Railway
+
+El proyecto no requiere dependencias: `npm start` ejecuta `server.js`, que escucha en `process.env.PORT`, sirve los archivos tal cual (sin reescrituras SPA) y responde 404 en rutas inexistentes.
+
+1. Sube el repositorio a GitHub.
+2. Railway → **New Project** → **Deploy from GitHub repo**.
+3. Railway detecta Node.js y ejecuta `npm start` (o usa `Procfile`).
+4. **Settings → Networking → Generate Domain**.
+5. Verifica `/` y `/quiz.html`.
 
 ## Formato de `data.json`
 
