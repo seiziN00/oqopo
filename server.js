@@ -27,7 +27,15 @@ function send(res, status, body, headers) {
 
 const server = http.createServer((req, res) => {
   const urlPath = decodeURIComponent(req.url.split("?")[0]);
-  const relative = urlPath === "/" ? "index.html" : urlPath.replace(/^\/+/, "");
+  let relative = urlPath === "/" ? "index.html" : urlPath.replace(/^\/+/, "");
+
+  // URLs limpias: /quiz -> quiz.html, /index -> index.html.
+  // Solo si no tiene extensión y no termina en "/".
+  if (!path.extname(relative) && !relative.endsWith("/")) {
+    const candidate = path.join(ROOT, relative + ".html");
+    if (fs.existsSync(candidate)) relative += ".html";
+  }
+
   const filePath = path.join(ROOT, relative);
 
   // Evita salir del directorio raíz (path traversal).
